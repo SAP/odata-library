@@ -235,7 +235,7 @@
 
 # 0.8.0
 
-- [FEATURE] Initial [changesets](https://github.wdf.sap.corp/ServiceTesting/ODataTestClient/blob/develop/doc/BATCH.md#use-changeset-to-call-post) implementation - Norbert Volf
+- [FEATURE] Initial [changesets](docs/BATCH.md#use-changeset-to-call-post) implementation - Norbert Volf
 - [FEATURE] Initial support for OData v4
 
 # 0.7.0

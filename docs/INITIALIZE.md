@@ -128,15 +128,15 @@ If you would like to use PEM format (typically for settings by shell environment
 Use `openssl` to convert the p12 to PEM format.
 
 ```shell
-openssl pkcs12 -in i332698.p12 -out i332698.client.pem -clcerts -nokeys
-openssl pkcs12 -in i332698.p12 -out i332698.key.pem -nocerts -nodes
+openssl pkcs12 -in myUser.p12 -out myUser.client.pem -clcerts -nokeys
+openssl pkcs12 -in myUser.p12 -out myUser.key.pem -nocerts -nodes
 ```
 
 You need also append certificate chain for certificates which is not signed by
 root certificates in Mozilla certificate store (which is included in node)
 
 ```shell
-openssl pkcs12 -in i332698.p12 -out i332698.ca.pem -cacerts -nokeys
+openssl pkcs12 -in myUser.p12 -out myUser.ca.pem -cacerts -nokeys
 ```
 
 ## TLS/SSL server certificate
